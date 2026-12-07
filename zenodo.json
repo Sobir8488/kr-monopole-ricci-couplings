@@ -1,0 +1,42 @@
+{
+  "title": "Code and data: Ricci couplings and the solid angle of self-gravitating Kalb-Ramond monopoles",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-07",
+  "description": "<p>Programs, interval certificates and numerical data for the article <em>Ricci couplings and the solid angle of self-gravitating Kalb&ndash;Ramond monopoles: computer-assisted existence, light deflection and radial stability</em>.</p><p>The deposit contains: the symbolic reduction of the covariant action and the closed-form far field; the interval certificates of the branch &chi; &isin; [0,1] at &xi;<sub>2</sub> = 1, of the branch &xi;<sub>2</sub> &isin; [0,3] at &chi; = 0 and of six solutions at isolated parameter values, with the programs that produce and replay them; exact rational and dyadic rechecks of the exterior bounds and of the geometry; the original archives of the interval computations with an integrity check; the second-variation analysis of the minimum; the weak-field expansion; boundary-value continuation in the vacuum value and the light-ring census; the reduction of radial perturbations, their spectra and the light-deflection check; and scripts that draw every figure of the article.</p><p>README.md describes each folder, the order in which to run the scripts, the expected output and the status (proof, exact or numerical) of each result. A quick check that takes about three minutes is provided in run_quick_checks.sh.</p>",
+  "creators": [
+    {
+      "name": "Turaev, Sobir",
+      "affiliation": "Ulugh Beg Astronomical Institute, Uzbekistan Academy of Sciences",
+      "orcid": "0000-0002-4932-241X"
+    },
+    {
+      "name": "Aliyev, Sarvar"
+    },
+    {
+      "name": "Mirzaqulov, Davronbek"
+    },
+    {
+      "name": "Yuldoshev, Qudratillo",
+      "affiliation": "Ulugh Beg Astronomical Institute, Uzbekistan Academy of Sciences",
+      "orcid": "0000-0002-6554-3618"
+    },
+    {
+      "name": "Jurakobilov, Asilbek"
+    }
+  ],
+  "keywords": [
+    "Kalb-Ramond field",
+    "magnetic monopole",
+    "spontaneous Lorentz violation",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "solid angle",
+    "gravitational lensing",
+    "radial stability"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Code is released under the MIT licence (LICENSE); data, certificates and documentation under CC BY 4.0 (LICENSE-DATA)."
+}
